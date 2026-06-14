@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">bt2cot</string>
+    <!-- description -->
+    <string name="app_desc">Scan for nearby Bluetooth (BLE + Classic) devices while you move, then estimate where each one is and plot it on the map.</string>
+
+    <!-- UI -->
+    <string name="bt2c_title">BT2COT</string>
+    <string name="bt2c_subtitle">Bluetooth device geolocation</string>
+    <string name="bt2c_status_idle">Idle — press Start to scan</string>
+    <string name="bt2c_start">Start scan</string>
+    <string name="bt2c_stop">Stop scan</string>
+    <string name="bt2c_compute">Compute &amp; plot</string>
+    <string name="bt2c_merge_toggle">Merge rotating BLE addresses (heuristic)</string>
+    <string name="bt2c_hint">Tip: walk a loop around the area for the best fix. Keep Location services on (Android requires it for Bluetooth scanning). Unlike Wi-Fi there is no scan-throttle toggle in Developer options — a single continuous BLE scan already avoids the throttle.</string>
+
+</resources>

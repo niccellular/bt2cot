@@ -1,0 +1,30 @@
+.DS_Store
+.gradle/
+.kotlin/
+.takdev/
+
+# built application files
+app/build/
+build/
+bin/
+gen/
+*.apk
+*.ap_
+*.dex
+*.class
+
+# Local configuration (sdk path, signing passwords) — never commit
+local.properties
+
+# IDE
+*.iml
+.idea/
+.classpath
+.project
+
+# Keystores
+*.jks
+*.keystore
+
+# Windows
+Thumbs.db

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_desc">Scan for nearby Bluetooth (BLE + Classic) devices while you move, then estimate where each one is and plot it on the map.\n\nDISTRIBUTION STATEMENT A. Approved for public release: distribution unlimited.</string>
+
+    <!-- will be wired in for 4.4 if the above is deemed acceptable -->
+    <string name="app_distro_statement">DISTRIBUTION STATEMENT A. Approved for public release: distribution unlimited.</string>
+
+
+</resources>
